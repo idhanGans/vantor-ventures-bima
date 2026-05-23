@@ -1,0 +1,43 @@
+.waveform {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+}
+
+.wave {
+  position: absolute;
+  width: 200%;
+  height: 100%;
+  top: 0;
+  left: -50%;
+  fill: none;
+  stroke: var(--accent-primary);
+  stroke-width: 2;
+  opacity: 0.08;
+  animation: moveWave 10s linear infinite;
+}
+
+.wave2 {
+  animation-duration: 15s;
+  animation-direction: reverse;
+  opacity: 0.05;
+}
+
+.wave3 {
+  animation-duration: 12s;
+  opacity: 0.03;
+}
+
+@keyframes moveWave {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(50%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .wave {
+    animation: none !important;
+  }
+}

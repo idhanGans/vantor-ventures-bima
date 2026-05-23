@@ -1,0 +1,22 @@
+.section {
+  padding: var(--section-padding) var(--page-padding);
+  background: var(--bg-primary);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.caseGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-xl);
+  max-width: var(--max-width);
+  width: 100%;
+  margin-top: var(--space-xl);
+}
+
+@media (max-width: 1024px) {
+  .caseGrid {
+    grid-template-columns: 1fr;
+  }
+}
